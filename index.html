@@ -1,408 +1,553 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blue Mall - Shopping & Dining Experience</title>
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Google Fonts -->
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أبيكس مول — حيث يلتقي الفخامة بالحياة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
-        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <span class="mobile-close" id="mobile-close"
+        ><i class="fas fa-times"></i
+      ></span>
+      <a href="#hero" onclick="closeMobileMenu()">الرئيسية</a>
+      <a href="#about" onclick="closeMobileMenu()">من نحن</a>
+      <a href="#menu" onclick="closeMobileMenu()">المطاعم</a>
+      <a href="#testimonials" onclick="closeMobileMenu()">آراء الزوار</a>
+      <a href="#contact" onclick="closeMobileMenu()">تواصل معنا</a>
+    </div>
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+    <!-- NAV -->
+    <nav id="nav">
+      <a href="#hero" class="nav-logo">أبيكس<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#hero">الرئيسية</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#menu">المطاعم</a></li>
+        <li><a href="#testimonials">آراء الزوار</a></li>
+        <li><a href="#contact" class="nav-cta">زورونا</a></li>
+      </ul>
+      <div class="nav-burger" id="nav-burger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
 
-    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-</head>
-
-<body>
-    <!-- Header -->
-    <header id="header">
-        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-            <div class="container  khaled">
-                <a class="navbar-brand" href="#home">
-                    <img src="img/photo_٢٠٢٥-٠٥-١٨_١٦-٠٦-٣١-removebg-preview.png" alt="Mall Logo" class="logo">
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link active" href="#home">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#about">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#menu">Menu</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#testimonials">Reviews</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">Contact</a>
-                        </li>
-                    </ul>
-                </div>
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-left">
+        <div class="hero-eyebrow">الوجهة الأولى في حلب</div>
+        <h1 class="hero-title">حيث<br />الفخامة<br /><em>تلتقي بالحياة</em></h1>
+        <p class="hero-desc">
+          عالم لا مثيل له من التسوق الراقي والمطاعم المختارة والترفيه الاستثنائي
+          — كل ذلك تحت سقف واحد أيقوني.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-gold"><span>استكشف مطاعمنا</span></a>
+          <a href="#about" class="btn-ghost">قصتنا</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">+200</div>
+            <div class="stat-label">علامة تجارية راقية</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">4</div>
+            <div class="stat-label">طوابق من التجارب</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">
+              12<sup style="font-size: 0.5em">ألف م²</sup>
             </div>
-        </nav>
-    </header>
+            <div class="stat-label">مساحة إجمالية</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img
+          src="img/Gemini_Generated_Image_g1m8vag1m8vag1m8.png"
+          alt="أبيكس مول من الداخل"
+          class="hero-img"
+        />
+        <div class="hero-badge">
+          <div class="hero-badge-inner">أبيكس<br />مول<br />◆<br />2025</div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>تمرير</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
 
-    <!-- Main Content -->
-    <main>
-        <!-- Home Section -->
-        <section id="home">
-            <div class="container">
-                <div class="row align-items-center min-vh-100">
-                    <div class="col-lg-6">
-                        <div class="home-content">
-                            <span class="subtitle">Welcome to Blue Mall</span>
-                            <h1 class="display-3 fw-bold mb-4">Your Ultimate Shopping Destination</h1>
-                            <p class="lead mb-4">Experience world-class shopping, dining, and entertainment all under
-                                one roof. Discover amazing deals and unforgettable moments.</p>
-                            <a href="#menu" class="btn btn-primary btn-lg">Explore Now</a>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <img src="img/AAA.jpg" alt="Mall Interior" class="img-fluid rounded shadow-lg">
-                    </div>
+    <!-- TICKER -->
+    <div class="ticker-wrap">
+      <div class="ticker-inner">
+        <span class="ticker-item">تسوق فاخر</span>
+        <span class="ticker-item">مطاعم راقية</span>
+        <span class="ticker-item">ترفيه متكامل</span>
+        <span class="ticker-item">سينما وألعاب</span>
+        <span class="ticker-item">أزياء وأناقة</span>
+        <span class="ticker-item">أبيكس مول حلب</span>
+        <span class="ticker-item">تسوق فاخر</span>
+        <span class="ticker-item">مطاعم راقية</span>
+        <span class="ticker-item">ترفيه متكامل</span>
+        <span class="ticker-item">سينما وألعاب</span>
+        <span class="ticker-item">أزياء وأناقة</span>
+        <span class="ticker-item">أبيكس مول حلب</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-img-wrap reveal">
+            <img
+              src="img/Gemini_Generated_Image_fdketxfdketxfdke.png"
+              alt="عن أبيكس"
+              class="about-img"
+            />
+            <div class="about-img-accent"></div>
+            <div class="about-img-label">تأسس 2025 — حلب</div>
+          </div>
+          <div class="about-content">
+            <div class="section-label reveal">قصتنا</div>
+            <h2 class="section-title reveal reveal-delay-1">
+              صُمِّم<br />للتميّز<br /><em>والاستثنائية</em>
+            </h2>
+            <p class="about-lead reveal reveal-delay-2">
+              أبيكس مول أكثر من مجرد وجهة — إنه تعبير عن الرقي. مكان حيث كل
+              تفصيلة مدروسة، وكل تجربة مرفوعة إلى أعلى المستويات.
+            </p>
+            <p class="about-body reveal reveal-delay-3">
+              يقع في قلب مدينة حلب، نجمع بين أرقى العلامات التجارية العالمية،
+              وأميز التجارب الطهي، وأعلى مستويات الترفيه تحت سقف معماري مذهل.
+              بيئتنا المختارة بعناية مصممة لتُلهم وتُبهج وتُدهش — في كل زيارة.
+            </p>
+            <div class="pillars reveal reveal-delay-4">
+              <div class="pillar">
+                <div class="pillar-icon"><i class="fas fa-store"></i></div>
+                <div class="pillar-name">تسوق</div>
+                <div class="pillar-desc">
+                  +200 علامة تجارية عالمية ومحلية مختارة
                 </div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon"><i class="fas fa-utensils"></i></div>
+                <div class="pillar-name">مطاعم</div>
+                <div class="pillar-desc">مطابخ عالمية ومطاعم بتوقيع خاص</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon"><i class="fas fa-film"></i></div>
+                <div class="pillar-name">ترفيه</div>
+                <div class="pillar-desc">سينما وألعاب وتجارب عائلية</div>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <!-- About Section -->
-        <section id="about" class="py-5">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-6">
-                        <img src="img/qq.png" alt="About Mall" class="img-fluid rounded shadow">
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="about-content">
-                            <h2 class="mb-4"><span class="text-primary">Blue Mall</span> - About Us</h2>
-                            <p class="lead mb-4">Discover a world of possibilities at Blue Mall, where shopping meets
-                                entertainment and dining excellence.</p>
+    <!-- EXPERIENCE STRIP -->
+    <section id="experience">
+      <div class="exp-grid">
+        <div class="exp-item" data-num="01">
+          <div class="exp-icon"><i class="fas fa-crown"></i></div>
+          <div class="exp-title">تسوق فاخر</div>
+          <div class="exp-text">
+            من دور الأزياء العالمية إلى المصممين المحليين الحصريين — اكتشف كل
+            شيء تحت سقف أيقوني واحد.
+          </div>
+        </div>
+        <div class="exp-item" data-num="02">
+          <div class="exp-icon"><i class="fas fa-wine-glass-alt"></i></div>
+          <div class="exp-title">مطاعم راقية</div>
+          <div class="exp-text">
+            رحلات ذواقة أبدعها طهاة مشهورون — كل وجبة قصة تستحق الرواية.
+          </div>
+        </div>
+        <div class="exp-item" data-num="03">
+          <div class="exp-icon"><i class="fas fa-ticket-alt"></i></div>
+          <div class="exp-title">سينما بريميوم</div>
+          <div class="exp-text">
+            شاشات بأحدث التقنيات وصالات VIP وآخر الإصدارات قبل الجميع.
+          </div>
+        </div>
+        <div class="exp-item" data-num="04">
+          <div class="exp-icon"><i class="fas fa-child"></i></div>
+          <div class="exp-title">مناطق عائلية</div>
+          <div class="exp-text">
+            مساحات مصممة بعناية حيث يجد كل فرد من العائلة لحظته المثالية.
+          </div>
+        </div>
+      </div>
+    </section>
 
-                            <div class="feature-item mb-4">
-                                <h4 class="mb-2"><i class="fas fa-store text-primary me-2"></i>Premium Shopping</h4>
-                                <p>Explore hundreds of international and local brands offering the latest fashion,
-                                    electronics, and lifestyle products.</p>
-                            </div>
+    <!-- DINING / MENU -->
+    <section id="menu">
+      <div class="container">
+        <div class="menu-header">
+          <div>
+            <div class="section-label reveal">التميّز الطهي</div>
+            <h2 class="section-title reveal reveal-delay-1">
+              القائمة<br /><em>المميزة</em>
+            </h2>
+          </div>
+          <p
+            class="reveal"
+            style="
+              max-width: 280px;
+              color: var(--muted);
+              font-size: 0.9rem;
+              line-height: 1.9;
+            "
+          >
+            كل طبق تحفة فنية — مصادر من أجود المكونات، محضّر بحرفية لا تهاون
+            فيها.
+          </p>
+        </div>
 
-                            <div class="feature-item mb-4">
-                                <h4 class="mb-2"><i class="fas fa-utensils text-primary me-2"></i>Diverse Dining</h4>
-                                <p>Enjoy a variety of cuisines from around the world in our food court and premium
-                                    restaurants.</p>
-                            </div>
-
-                            <div class="feature-item">
-                                <h4 class="mb-2"><i class="fas fa-film text-primary me-2"></i>Entertainment Hub</h4>
-                                <p>Experience state-of-the-art cinema, gaming zones, and family entertainment
-                                    facilities.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <div class="menu-grid">
+          <div class="menu-card reveal">
+            <div class="menu-card-number">01 — طبق رئيسي</div>
+            <div class="menu-card-name">طبق الأرز التراثي</div>
+            <div class="menu-card-desc">
+              أرز معطّر بالبهارات مطهو ببطء مع خضروات موسمية وأعشاب طازجة
+              وبروتين راقٍ من اختيارك. كلاسيكي خالد بلمسة معاصرة.
             </div>
-        </section>
-
-        <!-- Menu Section -->
-        <section id="menu" class="py-5 bg-light">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <span class="text-primary text-uppercase fw-bold">Our Selection</span>
-                    <h2 class="display-4 fw-bold mt-2">Popular Menu Items</h2>
-                </div>
-
-                <div class="row g-4">
-                    <!-- Menu Item 1 -->
-                    <div class="col-md-6">
-                        <div class="menu-item p-4 bg-white rounded shadow-sm">
-                            <div class="row align-items-center">
-                                <div class="col-3">
-                                    <img src="img/menu-1.png" alt="Rice Dish" class="img-fluid">
-                                </div>
-                                <div class="col-7">
-                                    <h4 class="mb-2">Special Rice Bowl</h4>
-                                    <p class="text-muted mb-0">Delicious aromatic rice served with fresh vegetables and
-                                        your choice of protein.</p>
-                                </div>
-                                <div class="col-2 text-end">
-                                    <h5 class="text-primary fw-bold mb-0">$19.99</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Menu Item 2 -->
-                    <div class="col-md-6">
-                        <div class="menu-item p-4 bg-white rounded shadow-sm">
-                            <div class="row align-items-center">
-                                <div class="col-3">
-                                    <img src="img/menu-1.png" alt="Pasta" class="img-fluid">
-                                </div>
-                                <div class="col-7">
-                                    <h4 class="mb-2">Gourmet Pasta</h4>
-                                    <p class="text-muted mb-0">Fresh pasta tossed in our signature sauce with premium
-                                        ingredients.</p>
-                                </div>
-                                <div class="col-2 text-end">
-                                    <h5 class="text-primary fw-bold mb-0">$24.99</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Menu Item 3 -->
-                    <div class="col-md-6">
-                        <div class="menu-item p-4 bg-white rounded shadow-sm">
-                            <div class="row align-items-center">
-                                <div class="col-3">
-                                    <img src="img/menu-1.png" alt="Burger" class="img-fluid">
-                                </div>
-                                <div class="col-7">
-                                    <h4 class="mb-2">Premium Burger</h4>
-                                    <p class="text-muted mb-0">Juicy beef patty with fresh toppings and special sauce on
-                                        a brioche bun.</p>
-                                </div>
-                                <div class="col-2 text-end">
-                                    <h5 class="text-primary fw-bold mb-0">$16.99</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Menu Item 4 -->
-                    <div class="col-md-6">
-                        <div class="menu-item p-4 bg-white rounded shadow-sm">
-                            <div class="row align-items-center">
-                                <div class="col-3">
-                                    <img src="img/menu-1.png" alt="Salad" class="img-fluid">
-                                </div>
-                                <div class="col-7">
-                                    <h4 class="mb-2">Fresh Garden Salad</h4>
-                                    <p class="text-muted mb-0">Crisp greens with seasonal vegetables and house-made
-                                        dressing.</p>
-                                </div>
-                                <div class="col-2 text-end">
-                                    <h5 class="text-primary fw-bold mb-0">$12.99</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Menu Item 5 -->
-                    <div class="col-md-6">
-                        <div class="menu-item p-4 bg-white rounded shadow-sm">
-                            <div class="row align-items-center">
-                                <div class="col-3">
-                                    <img src="img/menu-1.png" alt="Pizza" class="img-fluid">
-                                </div>
-                                <div class="col-7">
-                                    <h4 class="mb-2">Wood-Fired Pizza</h4>
-                                    <p class="text-muted mb-0">Traditional Italian pizza with fresh mozzarella and
-                                        artisan toppings.</p>
-                                </div>
-                                <div class="col-2 text-end">
-                                    <h5 class="text-primary fw-bold mb-0">$22.99</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Menu Item 6 -->
-                    <div class="col-md-6">
-                        <div class="menu-item p-4 bg-white rounded shadow-sm">
-                            <div class="row align-items-center">
-                                <div class="col-3">
-                                    <img src="img/menu-1.png" alt="Dessert" class="img-fluid">
-                                </div>
-                                <div class="col-7">
-                                    <h4 class="mb-2">Signature Dessert</h4>
-                                    <p class="text-muted mb-0">Indulgent sweet treat made fresh daily by our pastry
-                                        chefs.</p>
-                                </div>
-                                <div class="col-2 text-end">
-                                    <h5 class="text-primary fw-bold mb-0">$8.99</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="menu-card-footer">
+              <div class="menu-price">19.99$</div>
+              <div class="menu-tag">اختيار الشيف</div>
             </div>
-        </section>
-
-        <!-- Testimonials Section -->
-        <section id="testimonials" class="py-5">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <h2 class="display-4 fw-bold">What Our Visitors Say</h2>
-                </div>
-
-                <div class="row g-4">
-                    <div class="col-md-4">
-                        <div class="testimonial-card text-center p-4 bg-light rounded shadow-sm">
-                            <img src="img/person1.jpg" alt="Khaled Alhamdo" class="rounded-circle mb-3 testimonial-img">
-                            <h4 class="mb-2">Khaled Alhamdo</h4>
-                            <div class="text-warning mb-3">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="text-muted">"Amazing shopping experience! The variety of stores and the ambiance
-                                make it my favorite destination. Highly recommended!"</p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4">
-                        <div class="testimonial-card text-center p-4 bg-light rounded shadow-sm">
-                            <img src="img/person1.jpg" alt="Sara Ahmed" class="rounded-circle mb-3 testimonial-img">
-                            <h4 class="mb-2">Sara Ahmed</h4>
-                            <div class="text-warning mb-3">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star-half-alt"></i>
-                            </div>
-                            <p class="text-muted">"The food court has incredible variety and the entertainment options
-                                for kids are fantastic. Perfect family outing spot!"</p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4">
-                        <div class="testimonial-card text-center p-4 bg-light rounded shadow-sm">
-                            <img src="img/person1.jpg" alt="Mohammad Ali" class="rounded-circle mb-3 testimonial-img">
-                            <h4 class="mb-2">Mohammad Ali</h4>
-                            <div class="text-warning mb-3">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="text-muted">"Modern facilities, excellent customer service, and great deals. This
-                                mall has everything you need under one roof!"</p>
-                        </div>
-                    </div>
-                </div>
+          </div>
+          <div class="menu-card reveal reveal-delay-1">
+            <div class="menu-card-number">02 — باستا</div>
+            <div class="menu-card-name">باباردلي بالكمأة السوداء</div>
+            <div class="menu-card-desc">
+              باباردلي محضّر يدوياً في صلصة كريمية بالكمأة السوداء، ومغطى بجبن
+              برميجانو ريجانو المعتّق والأعشاب الطازجة.
             </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="py-5 bg-light">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <span class="text-primary text-uppercase fw-bold">Get in Touch</span>
-                    <h2 class="display-4 fw-bold mt-2">Visit Us Today</h2>
-                </div>
-
-                <div class="row g-5">
-                    <div class="col-lg-6">
-                        <div class="map-container rounded shadow">
-                            <iframe
-                                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12879.29816573143!2d37.1151359!3d36.1951488!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x152ff90023f8cb3d%3A0x7ceb66f8ec43dbed!2sBlue%20Mall!5e0!3m2!1sar!2s!4v1747693535324!5m2!1sar!2s"
-                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
-                                referrerpolicy="no-referrer-when-downgrade"></iframe>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6">
-                        <div class="contact-form bg-white p-4 rounded shadow">
-                            <h3 class="mb-4">Send Us a Message</h3>
-                            <form id="contact-form">
-                                <div class="mb-3">
-                                    <input type="text" class="form-control" id="name" placeholder="Your Name" required>
-                                </div>
-                                <div class="mb-3">
-                                    <input type="email" class="form-control" id="email" placeholder="Your Email"
-                                        required>
-                                </div>
-                                <div class="mb-3">
-                                    <input type="tel" class="form-control" id="phone" placeholder="Phone Number">
-                                </div>
-                                <div class="mb-3">
-                                    <textarea class="form-control" id="message" rows="5" placeholder="Your Message"
-                                        required></textarea>
-                                </div>
-                                <button type="submit" class="btn btn-primary w-100 py-3">Send Message</button>
-                                <div id="form-message" class="mt-3"></div>
-                            </form>
-                        </div>
-                    </div>
-                </div>
+            <div class="menu-card-footer">
+              <div class="menu-price">24.99$</div>
+              <div class="menu-tag">توقيع خاص</div>
             </div>
-        </section>
-    </main>
+          </div>
+          <div class="menu-card reveal reveal-delay-2">
+            <div class="menu-card-number">03 — مشويات</div>
+            <div class="menu-card-name">برغر واغيو المميز</div>
+            <div class="menu-card-desc">
+              ضفيرتان من لحم الواغيو المفروم، بصل كراميل، مخللات البيت، شيدر
+              معتّق وصلصتنا السرية الأوميامية على خبز البريوش.
+            </div>
+            <div class="menu-card-footer">
+              <div class="menu-price">16.99$</div>
+              <div class="menu-tag">الأكثر طلباً</div>
+            </div>
+          </div>
+          <div class="menu-card reveal reveal-delay-1">
+            <div class="menu-card-number">04 — خفيف</div>
+            <div class="menu-card-name">سلطة جنة الحدائق</div>
+            <div class="menu-card-desc">
+              خضروات تراثية، طماطم أيرلوم، فستق محمص، رمان، وصلصة الخل بالبوميلو
+              والعسل. خفيف، منعش، لا يُنسى.
+            </div>
+            <div class="menu-card-footer">
+              <div class="menu-price">12.99$</div>
+              <div class="menu-tag">نباتي</div>
+            </div>
+          </div>
+          <div class="menu-card reveal reveal-delay-2">
+            <div class="menu-card-number">05 — من الفرن</div>
+            <div class="menu-card-name">بيتزا نابولية بالحطب</div>
+            <div class="menu-card-desc">
+              عجينة أصيلة مخمّرة 72 ساعة، صلصة طماطم سان مارزانو، جبن فيور دي
+              لاتيه طازج، وإضافات حرفية مختارة. تُخبز على 480 درجة.
+            </div>
+            <div class="menu-card-footer">
+              <div class="menu-price">22.99$</div>
+              <div class="menu-tag">تقليدي</div>
+            </div>
+          </div>
+          <div class="menu-card reveal reveal-delay-3">
+            <div class="menu-card-number">06 — حلو</div>
+            <div class="menu-card-name">فوندان الذهب المنصهر</div>
+            <div class="menu-card-desc">
+              فوندان شوكولاتة فالرونا دافئ بقلب من الكراميل الذهبي السائل،
+              يُقدَّم مع آيس كريم فانيليا تاهيتي وأوراق ذهب 24 قيراط.
+            </div>
+            <div class="menu-card-footer">
+              <div class="menu-price">8.99$</div>
+              <div class="menu-tag">حلويات</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <!-- Footer -->
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-label reveal">أصوات الزوار</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          ماذا<br /><em>يقولون</em>
+        </h2>
+
+        <div class="reviews-grid">
+          <div class="review-card featured reveal">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+            <p class="review-text">
+              «أبيكس مول أعاد تعريف معنى تجربة التسوق في حلب كلياً. كل طابق وكل
+              زاوية مختارة بعناية تامة. أزوره كل أسبوع وفي كل مرة أجد ما
+              يدهشني.»
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">خ.ح</div>
+              <div>
+                <div class="review-name">خالد الحمدو</div>
+                <div class="review-role">زائر دائم · حلب</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card reveal reveal-delay-1">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star-half-alt"></i>
+            </div>
+            <p class="review-text">
+              «منطقة الطعام وحدها تستحق الزيارة. تنوع رائع، والترفيه العائلي
+              أبقى أطفالي مشغولين لساعات. المكان المفضل للعائلة بلا منازع.»
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">س.أ</div>
+              <div>
+                <div class="review-name">سارة أحمد</div>
+                <div class="review-role">عضو مخلص</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card reveal reveal-delay-2">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+            <p class="review-text">
+              «عصري، أنيق، وعالمي المستوى حقاً. الموظفون والعلامات التجارية
+              والأجواء — كل شيء يعكس معياراً رفيعاً. استثنائي فعلاً.»
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">م.ع</div>
+              <div>
+                <div class="review-name">محمد علي</div>
+                <div class="review-role">عضو VIP</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-label reveal">ابحث عنّا</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          زيارة<br /><em>أبيكس</em>
+        </h2>
+
+        <div class="contact-grid" style="margin-top: 4rem">
+          <div class="contact-info reveal">
+            <div class="contact-info-items">
+              <div class="contact-info-item">
+                <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <div class="ci-label">العنوان</div>
+                  <div class="ci-value">حلب، حي الشاهر، سوريا</div>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <div class="ci-label">البريد الإلكتروني</div>
+                  <div class="ci-value">hello@apexmall.sy</div>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="ci-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <div class="ci-label">الهاتف</div>
+                  <div class="ci-value" dir="ltr">+963 002 211 000</div>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="ci-icon"><i class="fas fa-clock"></i></div>
+                <div>
+                  <div class="ci-label">أوقات العمل</div>
+                  <div class="ci-value">يومياً من 10:00 ص حتى 11:00 م</div>
+                </div>
+              </div>
+            </div>
+            <iframe
+              class="map-frame"
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12879.29816573143!2d37.1151359!3d36.1951488!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x152ff90023f8cb3d%3A0x7ceb66f8ec43dbed!2sBlue%20Mall!5e0!3m2!1sar!2s!4v1747693535324!5m2!1sar!2s"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+
+          <div class="reveal reveal-delay-2">
+            <p class="contact-intro-text">
+              هل لديك استفسار، طلب شراكة، أو تريد ببساطة التواصل معنا؟ يسعدنا
+              سماعك.
+            </p>
+            <form id="contact-form" class="form-grid">
+              <div class="form-row">
+                <div class="field">
+                  <label>الاسم الكامل</label>
+                  <input type="text" id="name" placeholder="اسمك" required />
+                </div>
+                <div class="field">
+                  <label>البريد الإلكتروني</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="بريدك@الإلكتروني.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="field">
+                <label>الهاتف (اختياري)</label>
+                <input type="tel" id="phone" placeholder="+963 ..." dir="ltr" />
+              </div>
+              <div class="field">
+                <label>الرسالة</label>
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="ماذا تريد أن تخبرنا؟"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" id="submit-btn">
+                إرسال الرسالة
+                <i class="fas fa-arrow-left" style="margin-right: 0.75rem"></i>
+              </button>
+              <div id="form-msg"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
     <footer id="footer">
-        <div class="footer-top py-5">
-            <div class="container">
-                <div class="row g-4">
-                    <div class="col-lg-4">
-                        <h4 class="text-white mb-3">About Blue Mall</h4>
-                        <p class="text-light">This is Blue Mall, a premier shopping destination offering world-class
-                            retail, dining, and entertainment experiences.</p>
-                        <ul class="list-unstyled mt-4">
-                            <li class="mb-2 text-light"><i class="fas fa-map-marker-alt me-2"></i>Aleppo, Alshahar</li>
-                            <li class="mb-2 text-light"><i class="fas fa-envelope me-2"></i>khaled@hotmail.com</li>
-                            <li class="mb-2 text-light"><i class="fas fa-phone me-2"></i>+963 002 211 000</li>
-                        </ul>
-                    </div>
-
-                    <div class="col-lg-4">
-                        <h4 class="text-white mb-3">Quick Links</h4>
-                        <ul class="list-unstyled">
-                            <li class="mb-2"><a href="#home" class="text-light text-decoration-none">Home</a></li>
-                            <li class="mb-2"><a href="#about" class="text-light text-decoration-none">About Us</a></li>
-                            <li class="mb-2"><a href="#menu" class="text-light text-decoration-none">Menu</a></li>
-                            <li class="mb-2"><a href="#testimonials" class="text-light text-decoration-none">Reviews</a>
-                            </li>
-                            <li class="mb-2"><a href="#contact" class="text-light text-decoration-none">Contact</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="col-lg-4">
-                        <h4 class="text-white mb-3">Follow Us</h4>
-                        <ul class="list-unstyled">
-                            <li class="mb-2"><a href="#" class="text-light text-decoration-none"><i
-                                        class="fab fa-facebook me-2"></i>Facebook</a></li>
-                            <li class="mb-2"><a href="#" class="text-light text-decoration-none"><i
-                                        class="fab fa-twitter me-2"></i>Twitter</a></li>
-                            <li class="mb-2"><a href="#" class="text-light text-decoration-none"><i
-                                        class="fab fa-youtube me-2"></i>YouTube</a></li>
-                            <li class="mb-2"><a href="#" class="text-light text-decoration-none"><i
-                                        class="fab fa-instagram me-2"></i>Instagram</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">أبيكس<span>.</span></div>
+          <div class="footer-tagline">حيث يلتقي الفخامة بالحياة</div>
+          <p class="footer-about">
+            الوجهة الفاخرة الأولى للتسوق ونمط الحياة في حلب. صُمِّمت لمن يتطلع
+            إلى الاستثنائي.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
         </div>
-
-        <div class="copyright py-3 text-center">
-            <p class="mb-0 text-light">&copy; 2025 All Rights Reserved | Made by <strong><a href="#"
-                        class="text-white">Khaled Alhamdo</a></strong></p>
+        <div class="footer-col">
+          <h5>التنقل</h5>
+          <ul class="footer-links">
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#about">عن أبيكس</a></li>
+            <li><a href="#menu">المطاعم</a></li>
+            <li><a href="#testimonials">آراء الزوار</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
         </div>
+        <div class="footer-col">
+          <h5>التجارب</h5>
+          <ul class="footer-links">
+            <li><a href="#">أزياء وفخامة</a></li>
+            <li><a href="#">مطاعم راقية</a></li>
+            <li><a href="#">سينما وترفيه</a></li>
+            <li><a href="#">منطقة الأسرة</a></li>
+            <li><a href="#">صحة وجمال</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>معلومات</h5>
+          <ul class="footer-links">
+            <li>
+              <a href="#"
+                ><i
+                  class="fas fa-map-marker-alt"
+                  style="font-size: 0.7rem; color: var(--gold-dk)"
+                ></i>
+                الشاهر، حلب</a
+              >
+            </li>
+            <li>
+              <a href="tel:+963002211000" dir="ltr"
+                ><i
+                  class="fas fa-phone"
+                  style="font-size: 0.7rem; color: var(--gold-dk)"
+                ></i>
+                +963 002 211 000</a
+              >
+            </li>
+            <li>
+              <a href="mailto:hello@apexmall.sy"
+                ><i
+                  class="fas fa-envelope"
+                  style="font-size: 0.7rem; color: var(--gold-dk)"
+                ></i>
+                hello@apexmall.sy</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><i
+                  class="fas fa-clock"
+                  style="font-size: 0.7rem; color: var(--gold-dk)"
+                ></i>
+                يومياً 10:00 — 23:00</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2025 أبيكس مول. جميع الحقوق محفوظة.</div>
+        <div class="footer-legal">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">شروط الاستخدام</a>
+          <a href="#">إمكانية الوصول</a>
+        </div>
+      </div>
     </footer>
 
-    <!-- Bootstrap JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Custom JS -->
     <script src="script.js"></script>
-</body>
-
+  </body>
 </html>
